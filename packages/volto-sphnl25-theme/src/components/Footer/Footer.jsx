@@ -1,15 +1,9 @@
 // SemanticUI-free pre-@plone/components
 import React from 'react';
-import isEmpty from 'lodash/isEmpty';
-import { FormattedMessage, defineMessages, injectIntl } from 'react-intl';
-import { useSelector, shallowEqual } from 'react-redux';
+import { FormattedMessage, injectIntl } from 'react-intl';
 import UniversalLink from '@plone/volto/components/manage/UniversalLink/UniversalLink';
-import ConditionalLink from '@plone/volto/components/manage/ConditionalLink/ConditionalLink';
-import Logo from '@plone/volto/components/theme/Logo/Logo';
 import ftrLogo from '../../theme/media/Spark_logo_BLUE_svg.svg';
 import { Container } from '@plone/components';
-import { flattenToAppURL, addAppURL } from '@plone/volto/helpers/Url/Url';
-import config from '@plone/volto/registry';
 
 /**
  * Component to display the footer.
@@ -17,19 +11,7 @@ import config from '@plone/volto/registry';
  * @param {Object} intl Intl object
  * @returns {string} Markup of the component
  */
-const Footer = ({ intl }) => {
-  const { settings } = config;
-  const { lang, siteActions = [] } = useSelector(
-    (state) => ({
-      lang: state.intl.locale,
-      siteActions: state.actions?.actions?.site_actions,
-    }),
-    shallowEqual,
-  );
-  const navroot = useSelector((state) => state.navroot.data.navroot);
-  const footerLinks = navroot?.footer_links;
-  const footerLogos = navroot?.footer_logos;
-
+const Footer = () => {
   return (
     <footer id="footer">
       <Container className="footer">
