@@ -1,0 +1,22 @@
+#page-document.newsitem-view {
+  .newsitem-heading {
+    max-width: 600px;
+    margin: 60px auto 35px;
+    color: #293676;
+
+    h1.documentFirstHeading {
+      margin: 0 0 30px;
+      color: #293676;
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    .newsitem-metadata {
+      color: #5e6a72;
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.7;
+    }
+  }
+}

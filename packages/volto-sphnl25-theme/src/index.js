@@ -1,5 +1,6 @@
 import PlannerTemplate from './components/Blocks/Listing/PlannerTemplate';
 import AppCompactTemplate from './components/Blocks/Listing/AppCompactTemplate';
+import newsAuthor from './reducers/newsAuthor';
 
 const applyConfig = (config) => {
   config.blocks.blocksConfig.listing.variations = [
@@ -47,6 +48,11 @@ const applyConfig = (config) => {
       label: 'SparkBlue',
     },
   ];
+
+  config.addonReducers = {
+    ...config.addonReducers,
+    newsAuthor,
+  };
   return config;
 };
 
