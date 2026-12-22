@@ -8,6 +8,12 @@
 
 <!-- towncrier release notes start -->
 
+## 1.0.6 (2026-12-22)
+
+### Feature
+
+- Added a styled News Item heading displaying the article title, publication date, and author's full name. [#1](https://github.com/ghnire/volto-sphnl25-theme/issue/1)
+
 ## 1.0.5 (2025-01-27)
 
 ## 1.0.3 (2025-01-26)
