@@ -9,7 +9,6 @@ import { isInternalURL } from '@plone/volto/helpers/Url/Url';
 const AppCompactTemplate = ({ items, linkTitle, linkHref, isEditMode }) => {
   let link = null;
   let href = linkHref?.[0]?.['@id'] || '';
-  console.log(items);
   if (isInternalURL(href)) {
     link = (
       <ConditionalLink to={flattenToAppURL(href)} condition={!isEditMode}>
