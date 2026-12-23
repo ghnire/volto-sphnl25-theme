@@ -1,6 +1,7 @@
 import PlannerTemplate from './components/Blocks/Listing/PlannerTemplate';
 import AppCompactTemplate from './components/Blocks/Listing/AppCompactTemplate';
 import newsAuthor from './reducers/newsAuthor';
+import CommentSummaryTemplate from './components/Blocks/Listing/CommentSummaryTemplate';
 
 const applyConfig = (config) => {
   config.blocks.blocksConfig.listing.variations = [
@@ -14,6 +15,11 @@ const applyConfig = (config) => {
       id: 'listingApps',
       title: 'App list compact',
       template: AppCompactTemplate,
+    },
+    {
+      id: 'listingCommentSummary',
+      title: 'Comment Summary',
+      template: CommentSummaryTemplate,
     },
   ];
   config.blocks.themes = [

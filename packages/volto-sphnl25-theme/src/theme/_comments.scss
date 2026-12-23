@@ -1,0 +1,12 @@
+// Shared discussion styling for all comment-enabled content types
+
+.ui.container.comments {
+  width: 100%;
+  max-width: 800px !important;
+  margin-right: auto !important;
+  margin-left: auto !important;
+
+  @media (max-width: 840px) {
+    width: calc(100% - 40px) !important;
+  }
+}
