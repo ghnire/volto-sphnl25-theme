@@ -8,6 +8,12 @@
 
 <!-- towncrier release notes start -->
 
+## 1.0.9 (2026-12-23)
+
+### Feature
+
+- Restyle the Comment Summary listing as a responsive Spark-themed card with rounded corners, a subtle shadow, and an integrated heading. [#comment-summary-card](https://github.com/ghnire/volto-sphnl25-theme/issue/comment-summary-card)
+
 ## 1.0.8 (2026-12-23)
 
 ### Feature
