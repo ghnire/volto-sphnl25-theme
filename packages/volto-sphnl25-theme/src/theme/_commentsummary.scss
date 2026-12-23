@@ -1,5 +1,31 @@
 // Comment Summary listing variation
 
+// Card styling for the Comment Summary Listing Block
+#page-document .blocks-group-wrapper > .block.listing.listingCommentSummary {
+  width: 100%;
+  max-width: 800px;
+  padding: 24px 20px;
+  border-radius: 25px;
+  margin-right: auto;
+  margin-left: auto;
+  background-color: #fff;
+  box-shadow: 0 0 10px 5px var(--listing-box-shadow-color);
+
+  h2.headline {
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--light-blue);
+    margin: 0 0 12px;
+    color: var(--spark-grey);
+    font-size: 26px;
+    font-weight: var(--header-font-weight);
+    line-height: 1.2;
+  }
+
+  .pagination-wrapper {
+    margin-top: 20px;
+  }
+}
+
 .comment-summary-listing {
   width: 100%;
   max-width: 800px;
