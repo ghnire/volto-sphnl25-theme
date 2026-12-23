@@ -8,6 +8,12 @@
 
 <!-- towncrier release notes start -->
 
+## 1.0.8 (2026-12-23)
+
+### Feature
+
+- Redesign Listing Block pagination with rounded Spark-themed buttons, improved navigation controls, and compact result information. [#sparknet-pagination](https://github.com/ghnire/volto-sphnl25-theme/issue/sparknet-pagination)
+
 ## 1.0.7 (2026-12-23)
 
 ### Feature
