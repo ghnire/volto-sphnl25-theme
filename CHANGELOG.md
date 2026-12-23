@@ -8,6 +8,12 @@
 
 <!-- towncrier release notes start -->
 
+## 1.0.7 (2026-12-23)
+
+### Feature
+
+- Add a Comment Summary listing variation with author names, relative timestamps, and direct links to individual comments. Improve the responsive layout of discussion sections across content types. [#5](https://github.com/ghnire/volto-sphnl25-theme/issue/5)
+
 ## 1.0.6 (2026-12-22)
 
 ### Feature
