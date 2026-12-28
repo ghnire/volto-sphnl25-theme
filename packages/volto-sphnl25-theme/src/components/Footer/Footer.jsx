@@ -1,5 +1,6 @@
 // SemanticUI-free pre-@plone/components
-import React from 'react';
+import React, { useEffect, useState } from 'react';
+import Api from '@plone/volto/helpers/Api/Api';
 import { FormattedMessage, injectIntl } from 'react-intl';
 import UniversalLink from '@plone/volto/components/manage/UniversalLink/UniversalLink';
 import ftrLogo from '../../theme/media/Spark_logo_BLUE_svg.svg';
@@ -12,6 +13,52 @@ import { Container } from '@plone/components';
  * @returns {string} Markup of the component
  */
 const Footer = () => {
+  const [footerLinks, setFooterLinks] = useState([]);
+
+  useEffect(() => {
+    const api = new Api();
+    let active = true;
+
+    const loadFooterLinks = async () => {
+      try {
+        const folder = await api.get('/footer-links');
+
+        const items = (folder.items || []).filter(
+          (item) => item['@type'] === 'Link',
+        );
+
+        const links = await Promise.all(
+          items.map(async (item) => {
+            try {
+              const path = new URL(item['@id']).pathname;
+              const details = await api.get(path);
+
+              return {
+                title: details.title,
+                url: details.remoteUrl,
+              };
+            } catch (error) {
+              // Footer links are optional; failed requests should not block rendering.
+              return null;
+            }
+          }),
+        );
+
+        if (active) {
+          setFooterLinks(links.filter((link) => link?.url));
+        }
+      } catch (error) {
+        // Footer links are optional; failed requests should not block rendering.
+      }
+    };
+
+    loadFooterLinks();
+
+    return () => {
+      active = false;
+    };
+  }, []);
+
   return (
     <footer id="footer">
       <Container className="footer">
@@ -46,11 +93,11 @@ const Footer = () => {
           </div>
           <div className="footer-element">
             <ul>
-              <li>
-                <UniversalLink href="/nieuws-archief">
-                  Nieuws archief
-                </UniversalLink>
-              </li>
+              {footerLinks.map((link) => (
+                <li key={link.url}>
+                  <UniversalLink href={link.url}>{link.title}</UniversalLink>
+                </li>
+              ))}
             </ul>
           </div>
           <div className="footer-message footer-element">

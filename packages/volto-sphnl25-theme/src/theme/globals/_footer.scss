@@ -23,6 +23,11 @@
       align-items: left;
       margin-left: 1rem;
       text-align: left;
+      ul {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+      }
       .footer-element-flex {
         display: flex;
         width: 100%;
